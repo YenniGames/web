@@ -48,3 +48,26 @@
   .cards p { grid-area: description; margin-top: 6px; }
   .band { margin: 16px 0 32px; }
 }
+
+.app-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 290px);
+  align-items: center;
+  gap: clamp(20px, 5vw, 64px);
+  margin-top: 22px;
+  padding: clamp(20px, 4vw, 45px);
+  border: 1px solid #493961;
+  border-radius: 24px;
+  background: #20162f;
+}
+.app-preview img {
+  display: block;
+  width: min(100%, 290px);
+  height: auto;
+  justify-self: center;
+  border-radius: 24px;
+}
+@media (max-width: 660px) {
+  .app-preview { grid-template-columns: minmax(0, 1fr); }
+  .app-preview p { margin-bottom: 0; }
+}
