@@ -1,0 +1,50 @@
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#100c19;color:#faf7ff;font-family:system-ui,sans-serif;line-height:1.6}header{border-bottom:1px solid #ffffff1f}nav,main,footer{width:min(1120px,calc(100% - 40px));margin:auto}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}nav div,footer div{display:flex;flex-wrap:wrap;gap:20px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:#fff}.brand img{border-radius:10px}a{color:#dabdff;text-underline-offset:4px}nav a,footer a{text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid #ffd674;outline-offset:5px}.hero{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:clamp(24px,6vw,80px);padding:clamp(56px,9vw,118px) 0}.eyebrow,.tag{font-size:.875rem;letter-spacing:.12em;color:#ffdc85;font-weight:750}h1,h2,h3{line-height:1.06;letter-spacing:-.035em;margin:0 0 .4em}h1{font-size:clamp(3rem,8vw,7rem)}h2{font-size:clamp(1.8rem,4vw,3.1rem)}h3{font-size:1.75rem;margin-top:.5em}p{color:#d4c9e5;margin:.65em 0 1.25em}.intro{font-size:1.2rem;max-width:36ch}.button{display:inline-block;background:#dac0ff;color:#1d0d32;padding:11px 20px;border-radius:12px;font-weight:800;text-decoration:none}.art{background:#392460;border:1px solid #66508b;border-radius:34px;padding:12%;position:relative}.art img{width:100%;height:auto;display:block;border-radius:24px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cards article,.band{padding:clamp(20px,4vw,45px);border:1px solid #493961;border-radius:24px;background:#20162f}.cards p,.band p{margin-bottom:0}.band{margin:22px 0 52px;background:#281846}.document{max-width:720px;padding:64px 0}.document h1{font-size:clamp(2.5rem,7vw,5rem)}.document h2{font-size:1.5rem;margin-top:1.6em}footer{border-top:1px solid #ffffff24}@media(max-width:660px){.hero,.cards{grid-template-columns:1fr}.art{max-width:340px;padding:25px}footer{align-items:flex-start;flex-direction:column}.hero{padding:46px 0}nav div,footer div{gap:12px}}
+
+.hero h1 { max-width: 10ch; }
+.game-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  font-size: 1.75rem;
+}
+.game-icon.chess { background: #4e347b; color: #ead8ff; }
+.game-icon.mines { background: #60334b; color: #ffd2e2; }
+
+@media (max-width: 660px) {
+  nav, main, footer { width: calc(100% - 32px); }
+  nav { gap: 8px; padding: 8px 0; }
+  nav .brand { gap: 6px; white-space: nowrap; }
+  nav .brand img { width: 28px; height: 28px; }
+  nav div { gap: 10px; flex-wrap: nowrap; }
+  nav div a { display: flex; align-items: center; min-height: 44px; font-size: .875rem; }
+  .hero { display: block; position: relative; padding: 30px 0 34px; }
+  .hero .eyebrow { margin-top: 0; }
+  .hero h1 { font-size: clamp(2.3rem, 8.5vw, 3.8rem); max-width: min(10ch, calc(100% - 82px)); }
+  .hero .intro { font-size: 1rem; max-width: 42ch; }
+  .hero .art {
+    position: absolute;
+    inset: 62px 0 auto auto;
+    width: clamp(72px, 20vw, 116px);
+    padding: 5px;
+    border-radius: 18px;
+  }
+  .hero .art img { border-radius: 13px; }
+  .cards { gap: 10px; }
+  .cards article {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-areas: "icon mode" "icon title" "icon description";
+    column-gap: 12px;
+    align-items: start;
+    padding: 15px;
+    border-radius: 18px;
+  }
+  .cards .game-icon { grid-area: icon; margin: 0; }
+  .cards .tag { grid-area: mode; font-size: .72rem; }
+  .cards h3 { grid-area: title; margin: 4px 0 0; font-size: 1.3rem; }
+  .cards p { grid-area: description; margin-top: 6px; }
+  .band { margin: 16px 0 32px; }
+}
