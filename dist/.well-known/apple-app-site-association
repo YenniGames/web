@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["S778K4TS8W.com.yennigames"],
+        "components": [{"/": "/invite"}, {"/": "/invite/"}]
+      }
+    ]
+  }
+}

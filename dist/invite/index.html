@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Game invite · Yenni Games</title>
+  <link rel="icon" href="../assets/yenni.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header><nav aria-label="Main navigation">
+    <a class="brand" href="../"><img src="../assets/yenni.png" alt="" width="38" height="38">Yenni Games</a>
+    <a href="../support/">Support</a>
+  </nav></header>
+  <main><article class="document">
+    <h1>Game challenge</h1>
+    <p>To join, open Yenni Games on your iPhone, go to Friends, and choose Enter an invite code.</p>
+    <p id="invite-code">Ask your friend for their eight-character invite code.</p>
+  </article></main>
+  <footer><div><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></div></footer>
+  <script>
+    const code = new URLSearchParams(location.search).get('code');
+    if (code && /^[0-9A-F]{8}$/.test(code)) {
+      document.getElementById('invite-code').textContent = 'Invite code: ' + code;
+    }
+  </script>
+</body>
+</html>
