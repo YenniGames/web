@@ -1,0 +1,84 @@
+.trash-rush {
+  background: #14231d;
+  color: #f8faed;
+}
+
+.trash-rush p { color: #d5dfcd; }
+.trash-rush a { color: #daff73; }
+
+.rush-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+  align-items: center;
+  gap: clamp(24px, 6vw, 76px);
+  padding: clamp(40px, 7vw, 98px) 0;
+}
+
+.rush-studio {
+  margin-bottom: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+}
+
+.rush-intro h1 {
+  color: #f8faed;
+  font-size: clamp(3.3rem, 8.2vw, 7.25rem);
+  font-weight: 900;
+  letter-spacing: -.08em;
+  text-transform: uppercase;
+}
+
+.rush-intro h1 em {
+  display: block;
+  color: #daff73;
+  font-style: normal;
+}
+
+.rush-intro p { max-width: 43ch; }
+.rush-intro .rush-lede { color: #f8faed; font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 750; }
+
+.trash-rush .rush-cta {
+  display: inline-block;
+  background: #daff73;
+  color: #15231d;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.rush-cta:hover { text-decoration: underline; }
+.rush-cta:focus-visible { outline-offset: 5px; outline: 2px solid #f8faed; }
+.rush-status { margin: 10px 0 0; font-size: .9rem; }
+
+.rush-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: cover;
+  border: 1px solid #526751;
+  border-radius: 24px;
+}
+
+.rush-gameplay {
+  border-top: 1px solid #526751;
+  padding: clamp(28px, 5vw, 60px) 0;
+}
+
+.rush-gameplay > p { max-width: 65ch; }
+.rush-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 3vw, 36px); }
+.rush-gallery figure { margin: 0; }
+.rush-gallery img { display: block; width: 100%; height: auto; border: 1px solid #526751; border-radius: 16px; }
+.rush-gallery figcaption { margin-top: 10px; font-weight: 750; }
+.trash-rush .document { border-top: 1px solid #526751; }
+.trash-rush .document h3 { font-size: 1.22rem; }
+
+@media (max-width: 660px) {
+  .trash-rush nav div { flex-wrap: wrap; justify-content: end; }
+  .rush-hero { grid-template-columns: 1fr; }
+  .rush-intro h1 em { display: inline; }
+  .rush-cover { max-height: 440px; object-position: center 45%; }
+  .rush-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
